@@ -1,0 +1,25 @@
+#include <winres.h>
+#include "version.h"
+
+1 ICON "NierTrainer.ico"
+
+1 VERSIONINFO
+FILEVERSION NIER_TRAINER_VERSION_RC
+PRODUCTVERSION NIER_TRAINER_VERSION_RC
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "NieR:Automata trainer"
+      VALUE "ProductName", "NierTrainer"
+      VALUE "FileVersion", NIER_TRAINER_VERSION
+      VALUE "ProductVersion", NIER_TRAINER_VERSION
+      VALUE "OriginalFilename", "NierTrainer.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

@@ -1,0 +1,10 @@
+build/
+out/
+.vs/
+*.user
+trainer.ini
+*.exe.new
+*.exe.old
+save_backups/
+NierTrainer*.log
+*.dmp
